@@ -230,5 +230,23 @@ namespace OdisseiaVR.Tour
         {
             return location != null && location.Challenges.Count > 0;
         }
+
+        #if UNITY_EDITOR
+                [ContextMenu("Pular Vídeo / Desafio Atual")]
+                private void EditorSkipChallenge()
+                {
+                    OnSkipRequested();
+                }
+
+                private void Update()
+                {
+                    // Usa o New Input System (padrão em projetos XR)
+                    var keyboard = UnityEngine.InputSystem.Keyboard.current;
+                    if (keyboard != null && (keyboard.kKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame))
+                    {
+                        OnSkipRequested();
+                    }
+                }
+        #endif
     }
 }
