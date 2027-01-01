@@ -1,34 +1,85 @@
 # File Tree: Scripts
 
-**Generated:** 10/7/2026, 3:40:41 PM
-**Root Path:** `c:\Users\Admin\Documents\GitHub\Indicacao-Geografica\Assets\_Project\Scripts`
+**Generated:** 1/1/2027, 9:31:48 AM
+**Path:** `OdisseiaVR-IG\Assets\_Project\Scripts`
 
 ```
 ├── 📁 Core
 │   ├── 📄 AppContext.cs
+│   ├── 📄 AppContext.cs.meta
 │   ├── 📄 IScreenOverlay.cs
-│   └── 📄 SceneLoader.cs
+│   ├── 📄 IScreenOverlay.cs.meta
+│   ├── 📄 LocalizationManager.cs
+│   ├── 📄 LocalizationManager.cs.meta
+│   ├── 📄 PersistentFade.cs
+│   ├── 📄 PersistentFade.cs.meta
+│   ├── 📄 SceneLoader.cs
+│   └── 📄 SceneLoader.cs.meta
+├── 📁 Lobby
+│   ├── 📄 LobbyManager.cs
+│   └── 📄 LobbyManager.cs.meta
 ├── 📁 Tour
 │   ├── 📁 Challenges
+│   │   ├── 📄 Hotspot.cs
+│   │   ├── 📄 Hotspot.cs.meta
+│   │   ├── 📄 HotspotManager.cs
+│   │   ├── 📄 HotspotManager.cs.meta
 │   │   ├── 📄 IChallengeHandler.cs
+│   │   ├── 📄 IChallengeHandler.cs.meta
 │   │   ├── 📄 QuizChallengeHandler.cs
-│   │   └── 📄 VideoChallengeHandler.cs
+│   │   ├── 📄 QuizChallengeHandler.cs.meta
+│   │   ├── 📄 VideoChallengeHandler.cs
+│   │   └── 📄 VideoChallengeHandler.cs.meta
 │   ├── 📁 Data
 │   │   ├── 📄 ITourRepository.cs
+│   │   ├── 📄 ITourRepository.cs.meta
 │   │   ├── 📄 JsonTourRepository.cs
+│   │   ├── 📄 JsonTourRepository.cs.meta
 │   │   ├── 📄 TourDtos.cs
-│   │   └── 📄 TourModels.cs
+│   │   ├── 📄 TourDtos.cs.meta
+│   │   ├── 📄 TourModels.cs
+│   │   ├── 📄 TourModels.cs.meta
+│   │   ├── 📄 TourSessionStats.cs
+│   │   └── 📄 TourSessionStats.cs.meta
+│   ├── 📁 Ui
+│   │   ├── 📄 HotspotPopupUI.cs
+│   │   ├── 📄 HotspotPopupUI.cs.meta
+│   │   ├── 📄 QuizScoreCounterUI.cs
+│   │   ├── 📄 QuizScoreCounterUI.cs.meta
+│   │   ├── 📄 TourSummaryUI.cs
+│   │   └── 📄 TourSummaryUI.cs.meta
+│   ├── 📄 Challenges.meta
+│   ├── 📄 Data.meta
 │   ├── 📄 ITourView.cs
+│   ├── 📄 ITourView.cs.meta
 │   ├── 📄 PanoramaPresenter.cs
+│   ├── 📄 PanoramaPresenter.cs.meta
 │   ├── 📄 TourAudio.cs
+│   ├── 📄 TourAudio.cs.meta
+│   ├── 📄 TourManager.cs
+│   ├── 📄 TourManager.cs.meta
 │   ├── 📄 TourProgress.cs
+│   ├── 📄 TourProgress.cs.meta
 │   ├── 📄 TourSettings.cs
+│   ├── 📄 TourSettings.cs.meta
+│   ├── 📄 TourUIManager.cs
+│   ├── 📄 TourUIManager.cs.meta
+│   ├── 📄 Ui.meta
 │   ├── 📄 VideoPanoramaPlayer.cs
-│   └── 📄 XrTourInput.cs
-├── 📄 LobbyManager.cs
-├── 📄 PersistentFade.cs
-├── 📄 TourManager.cs
-├── 📄 TourUIManager.cs
+│   ├── 📄 VideoPanoramaPlayer.cs.meta
+│   ├── 📄 XrTourInput.cs
+│   └── 📄 XrTourInput.cs.meta
+├── 📁 Ui
+│   ├── 📄 LanguageSelectorUI.cs
+│   ├── 📄 LanguageSelectorUI.cs.meta
+│   ├── 📄 LocalizedUiText.cs
+│   └── 📄 LocalizedUiText.cs.meta
+├── 📄 Core.meta
+├── 📄 Lobby.meta
+├── 📄 Tour.meta
+├── 📄 Ui.meta
+├── 📝 arquitetura.md
+├── 📄 arquitetura.md.meta
 ├── ⚙️ tour_data.json
 └── 📄 tour_data.json.meta
 ```
